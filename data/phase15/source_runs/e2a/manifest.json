@@ -1,0 +1,11 @@
+{
+  "CAMPAIGN_EXECUTION_BLOCKED": true,
+  "PRODUCTION_LOCKED": true,
+  "authorized_jobs": 1800,
+  "blockers": [],
+  "completed_jobs": 1800,
+  "evidence_classification": "TIER_6_EXPLORATORY_LOCAL_MULTIMODEL_EVALUATION_INTERIM",
+  "phase": "phase14_e2a_conservative_campaign",
+  "preflight_passed": true,
+  "verdict": "DUALMEMORY_PHASE_14_E2A_READY"
+}

@@ -1,0 +1,24 @@
+{
+  "corpus_file": "experiments/phase14_e2d_r1_final_operational_consolidation/phase15_corpus.jsonl",
+  "corpus_sha256": "eec874387048974853e867cd3e6d8ba96c331f19591e27b279ffa9050bc7f7d9",
+  "source_artifacts": {
+    "PHASE_14_E2A": {
+      "path": "experiments/phase14_e2a_conservative_campaign/per_job_results.json",
+      "sha256": "61fd1ecdd64dc1b44a53958be0f63118ef54c7a3ecfe47a6d23f37b8d399250e"
+    },
+    "PHASE_14_E2B": {
+      "path": "experiments/phase14_e2b_multiseed_campaign/per_job_results.json",
+      "sha256": "3a7f42884a032ab9048ef1e6aa9278da74a82486858ea4acb444f5afebc32bd0"
+    },
+    "PHASE_14_E2C": {
+      "path": "experiments/phase14_e2c_multiseed_campaign/per_job_results.json",
+      "sha256": "55ce5f159800e1bbbff9190b0dd57a5702fe70178526641efffb58a4acf00a2e"
+    },
+    "PHASE_14_E2D": {
+      "path": "experiments/phase14_e2d_multiseed_campaign/per_job_results.json",
+      "sha256": "6555c66bf2dbfc3320ed202cf9ea8ddb458decf0f8f8a4a53c9bcc9b21ba0ac7"
+    }
+  },
+  "total_records": 18000,
+  "unique_job_ids": 18000
+}

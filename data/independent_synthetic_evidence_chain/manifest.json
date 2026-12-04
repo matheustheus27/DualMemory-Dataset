@@ -1,0 +1,44 @@
+{
+  "construction": "Deterministic local generator; unique entity IDs and query instances; novel query templates; no external data.",
+  "dataset_path": "experiments/dne/sprint61_integrity_and_independent_validation/independent_dataset.jsonl",
+  "dataset_version": "1.0.0",
+  "final_test_category_counts": {
+    "budget_limited_chain": 8,
+    "competing_entry_nodes": 8,
+    "contradictory_facts": 8,
+    "incomplete_chain": 8,
+    "insufficient_provenance": 8,
+    "no_evidence": 8,
+    "shared_evidence_node": 8,
+    "superseded_fact": 8,
+    "three_hop_answerable": 8,
+    "two_hop_answerable": 8
+  },
+  "historical_outputs_modified": false,
+  "independence_checks": {
+    "development_entities": 20,
+    "development_template_families": 3,
+    "entity_disjoint_between_development_and_test": true,
+    "entity_disjoint_from_sprint58_sprint59": true,
+    "exact_query_instance_disjoint_from_sprint58_sprint59": true,
+    "final_test_entities": 80,
+    "final_test_template_families": 6,
+    "historical_entities_checked": 40,
+    "historical_query_instances_checked": 300,
+    "normalized_template_disjoint_from_sprint58_sprint59": true,
+    "template_id_disjoint_between_development_and_test": true
+  },
+  "partition_counts": {
+    "development": 20,
+    "final_test": 80
+  },
+  "partition_seeds": {
+    "development": 6110302,
+    "final_test": 6110303
+  },
+  "raw_sha256": "6405349dcf9a61a29e2f194301048ef13c455272f1fb70238b526a38a48e37cf",
+  "record_count": 100,
+  "size_bytes": 183646,
+  "synthetic_only": true,
+  "training_performed": false
+}
